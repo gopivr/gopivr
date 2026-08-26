@@ -1,11 +1,7 @@
 # Hi 👋, I'm Gopi
 
-## Solution Architect | Cloud Engineer | AI Enthusiast
-
-I have 12+ years of experience designing and building enterprise applications using Java, Spring Boot, AWS, Terraform, and Microservices.
-
-Currently exploring Generative AI, RAG, and AI-powered enterprise solutions.
-
+AI Engineer | Solution Architect | Full-Stack Engineer
+Building Agentic AI, Multi-Agent Systems & Enterprise AI Applications
 ---
 
 ## 🚀 About Me
